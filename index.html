@@ -72,7 +72,8 @@
                         <div class="about-signature" style="text-align: left; border-top: 1px solid var(--glass-border); padding-top: 1.5rem;">
                             <h4 style="color: var(--text-primary); font-size: 1.2rem; margin-bottom: 0.2rem;">Pankaj Ahuja</h4>
                             <span style="color: var(--accent-color); font-weight: 600; font-size: 0.9rem; display: block; margin-bottom: 0.5rem;">Founder, Tradables</span>
-
+                            <p>Passed the FRM® Part II exam. FRM certification has not been awarded.</p>
+                            <p>Holds a valid NISM Equity Derivatives certificate.</p>
                             <div class="badge" style="margin-bottom: 0;">Discipline Over Direction</div>
                         </div>
                     </div>
@@ -106,8 +107,9 @@
                             <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
                         </svg>
                     </div>
-                    <h3>Startup Fundraising Consulting</h3>
-                    <p>We help founders explain their business model, organise their pitch decks and prepare for questions from investors. Funding is never guaranteed.</p>
+                    <h3>Startup Consulting</h3>
+                    <p>Our pilot programme helps founders prepare pitch decks and meet potential investors. Investors make their own decisions. We do not handle investment funds or guarantee funding.</p>
+                    <p>Fees may include a fixed fee and a success fee. This gives us a financial interest in a completed transaction.</p>
 
                 </div>
             </div>
@@ -146,23 +148,24 @@
                         <input type="hidden" name="_next" value="https://tradables.in/index.html#contact">
                         <input type="text" name="_honey" style="display:none">
                         <div class="form-group">
-                            <input type="text" name="name" placeholder="Your Name" required>
+                            <input type="text" aria-label="Your name" name="name" placeholder="Your Name" required>
                         </div>
                         <div class="form-group">
-                            <input type="email" name="email" placeholder="Email Address" required>
+                            <input type="email" aria-label="Email address" name="email" placeholder="Email Address" required>
                         </div>
                         <div class="form-group">
-                            <select name="inquiry_type" required>
+                            <select aria-label="Enquiry category" name="inquiry_type" required>
                                 <option value="" disabled selected>How can we help?</option>
-                                <option value="consulting">Startup Fundraising Consulting</option>
+                                <option value="consulting">Startup Consulting</option>
                                 <option value="partnership">Partnership Inquiry</option>
                                 <option value="other">General Inquiry</option>
                             </select>
                         </div>
                         <div class="form-group">
-                            <textarea name="message" rows="4" placeholder="How can we help you?" required></textarea>
+                            <textarea aria-label="Message" name="message" rows="4" placeholder="How can we help you?" required></textarea>
                         </div>
-                <label><input type="checkbox" required> I agree to FormSubmit forwarding my details and message to Tradables by email so Tradables can respond to my enquiry.</label>
+                <p>Do not send passwords, financial records or confidential pitch decks. Read our <a href="#privacy" style="color:inherit;text-decoration:underline">privacy notice</a> before submitting.</p>
+                <label><input type="checkbox" name="enquiry_consent" value="yes" required> I agree to FormSubmit forwarding my details to Tradables by email so Tradables can respond to my enquiry.</label>
                         <button type="submit" class="btn-primary submit-btn">Send Message</button>
                     </form>
                 </div>
@@ -170,6 +173,19 @@
         </div>
     </section>
 
+    <section class="container" aria-label="Website policies" style="padding-block:2rem;line-height:1.7;overflow-wrap:anywhere">
+        <div class="glass-panel" style="padding:clamp(1rem,4vw,3rem)">
+            <h2 id="privacy" style="scroll-margin-top:7rem">Privacy notice</h2>
+            <p>Tradables is a sole proprietorship operated by Pankaj Ahuja. The contact form collects your name, email address, enquiry category and message to respond to you and manage follow-up.</p>
+            <p style="margin-block:1rem">FormSubmit processes submissions and emails them to Tradables. Its <a href="https://formsubmit.co/help" style="color:inherit;text-decoration:underline">help page</a> states that it keeps submissions for 30 days. That period does not apply to our email copies. We keep correspondence as needed to handle your enquiry, meet legal obligations or resolve disputes.</p>
+            <p>The site uses GitHub Pages for hosting and Google Fonts for typography. These providers may receive your IP address and browser details. FormSubmit may use a CAPTCHA to prevent spam.</p>
+            <p style="margin-top:1rem">To contact us without the form, withdraw consent, request access, correction or deletion, or raise a privacy concern, email Pankaj Ahuja at <a style="color:inherit;text-decoration:underline" href="mailto:pankaj@tradables.in">pankaj@tradables.in</a>. Withdrawal does not undo earlier processing. Some records may need to be retained by law.</p>
+            <h2 id="terms" style="margin-top:2rem;scroll-margin-top:7rem">Website terms and risk disclosure</h2>
+            <p>This site describes Tradables’ work. It does not invite you to invest in our trading activities or in any startup. Options can cause substantial losses. Do not use this site as a basis for a trade or investment.</p>
+            <p style="margin-block:1rem">An enquiry does not create a consulting engagement or require payment. Before starting work, agree in writing on scope, fees, any success fee trigger, cancellation and refund terms. No payments are collected through this website. These terms do not limit statutory rights.</p>
+            <p>Questions or complaints can be sent to Pankaj Ahuja at pankaj@tradables.in.</p>
+        </div>
+    </section>
     <footer class="footer">
         <div class="container footer-container">
             <div class="footer-brand">
@@ -183,6 +199,8 @@
                 <a href="#about">About</a>
                 <a href="#expertise">Expertise</a>
                 <a href="#contact">Contact</a>
+                <a href="#privacy">Privacy</a>
+                <a href="#terms">Terms &amp; Risk</a>
             </div>
         </div>
         <div class="footer-bottom">
