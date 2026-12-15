@@ -2,6 +2,11 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <script>
+        if (/^piyush(?:batra)?\d*$/.test((new URLSearchParams(location.search).get('id') || '').toLowerCase().replace(/[^a-z0-9]/g, ''))) {
+            location.replace('https://dashboard.tradables.in/');
+        }
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow">
     <title>Performance Analytics - Tradables</title>
@@ -289,6 +294,6 @@
             if (e.key === 'Enter') checkPassword();
         });
     </script>
-    <script src="analytics.js?v=20261020_04"></script>
+    <script src="analytics.js?v=20261215_01"></script>
 </body>
 </html>
